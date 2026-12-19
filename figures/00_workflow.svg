@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684pt" height="174.421969pt" viewBox="0 0 684 174.421969" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T02:54:05.712724</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 174.421969 
+L 684 174.421969 
+L 684 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.5568 131.185969 
+L 123.0408 131.185969 
+L 123.0408 51.906769 
+L 12.5568 51.906769 
+z
+" style="fill: #1f3a5f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 146.4768 131.185969 
+L 256.9608 131.185969 
+L 256.9608 51.906769 
+L 146.4768 51.906769 
+z
+" style="fill: #1b9aaa"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 280.3968 131.185969 
+L 390.8808 131.185969 
+L 390.8808 51.906769 
+L 280.3968 51.906769 
+z
+" style="fill: #1b9aaa"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 414.3168 131.185969 
+L 524.8008 131.185969 
+L 524.8008 51.906769 
+L 414.3168 51.906769 
+z
+" style="fill: #1b9aaa"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 548.2368 131.185969 
+L 658.7208 131.185969 
+L 658.7208 51.906769 
+L 548.2368 51.906769 
+z
+" style="fill: #1f3a5f"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="67.464" y="74.94478" transform="rotate(-0 67.464 74.94478)">1. Download</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(45.072477 103.788666)">UCI Online</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(51.596227 113.990991)">Retail II</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 128.386484 91.546369 
+Q 133.083579 91.546369 135.544607 91.546369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 130.744607 89.146369 
+L 135.544607 91.546369 
+L 130.744607 93.946369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="201.384" y="74.94478" transform="rotate(-0 201.384 74.94478)">2. Clean</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(154.635992 103.788666)">remove cancellations,</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(154.65193 113.990991)">duplicates, bad prices</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 262.306484 91.546369 
+Q 267.003579 91.546369 269.464607 91.546369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 264.664607 89.146369 
+L 269.464607 91.546369 
+L 264.664607 93.946369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="335.304" y="74.94478" transform="rotate(-0 335.304 74.94478)">3. Summarise</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(296.777086 103.788666)">weekly revenue +</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(304.966305 113.990991)">SQL questions</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 396.226484 91.546369 
+Q 400.923579 91.546369 403.384607 91.546369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 398.584607 89.146369 
+L 403.384607 91.546369 
+L 398.584607 93.946369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="469.224" y="74.944351" transform="rotate(-0 469.224 74.944351)">4. Forecast</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(434.895953 103.788666)">4 models tested</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(442.472906 113.990991)">on past data</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 530.146484 91.546369 
+Q 534.843579 91.546369 537.304607 91.546369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 532.504607 89.146369 
+L 537.304607 91.546369 
+L 532.504607 93.946369 
+" style="fill: none; stroke: #1f3a5f; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="603.144" y="74.94478" transform="rotate(-0 603.144 74.94478)">5. Decide</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(568.513805 103.788666)">stock, staffing &amp;</text>
+    <text style="font-size: 8.5px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; fill: #ffffff" transform="translate(563.215914 113.990991)">cash-flow planning</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 13px; font-family: 'Arial', 'DejaVu Sans', 'Liberation Sans', 'Bitstream Vera Sans', sans-serif; text-anchor: middle; fill: #1f3a5f" x="342" y="17.077969" transform="rotate(-0 342 17.077969)">How this project works</text>
+   </g>
+  </g>
+ </g>
+</svg>

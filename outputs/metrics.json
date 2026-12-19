@@ -1,0 +1,70 @@
+{
+  "cleaning": {
+    "raw_rows": 1067371,
+    "cancellation_rows": 19494,
+    "cancellation_invoices": 8292,
+    "total_invoices": 53628,
+    "missing_customer_rows": 243007,
+    "missing_description_rows": 4382,
+    "date_min": "2009-12-01 07:45:00",
+    "date_max": "2011-12-09 12:50:00",
+    "removed_nonpositive_quantity": 3457,
+    "removed_nonpositive_price": 2750,
+    "removed_non_product_codes": 4255,
+    "removed_missing_description": 0,
+    "removed_exact_duplicates": 33670,
+    "clean_rows": 1003745,
+    "clean_missing_customer_rows": 226868,
+    "clean_invoices": 39584,
+    "clean_customers_identified": 5862,
+    "clean_countries": 43,
+    "clean_total_revenue_gbp": 19700963.37,
+    "line_revenue_p99_9_gbp": 765.0,
+    "lines_above_p99_9": 996,
+    "max_line_revenue_gbp": 168469.6,
+    "max_quantity": 80995,
+    "weekly_weeks": 104,
+    "weekly_start": "2009-12-07",
+    "weekly_end": "2011-11-28",
+    "weekly_mean_gbp": 182272.32,
+    "weekly_median_gbp": 163629.52,
+    "weekly_max_gbp": 375812.78,
+    "weekly_max_week": "2010-11-08",
+    "uk_revenue_share_pct": 85.5,
+    "top_country_excl_uk": "EIRE",
+    "top_product": "REGENCY CAKESTAND 3 TIER"
+  },
+  "backtest": {
+    "design": "expanding window, 4-week horizon, origins every 4 weeks over the final 32 complete weeks (8 origins, 32 forecasts/model)",
+    "metrics": {
+      "Naive": {
+        "MAE_gbp": 47466.08,
+        "RMSE_gbp": 58085.34,
+        "MAPE_pct": 24.79
+      },
+      "Seasonal naive (52w)": {
+        "MAE_gbp": 34332.63,
+        "RMSE_gbp": 44807.7,
+        "MAPE_pct": 18.92
+      },
+      "ETS (damped Holt)": {
+        "MAE_gbp": 47675.18,
+        "RMSE_gbp": 59140.45,
+        "MAPE_pct": 24.57
+      },
+      "Gradient boosting (lags)": {
+        "MAE_gbp": 42818.22,
+        "RMSE_gbp": 56040.1,
+        "MAPE_pct": 22.19
+      }
+    },
+    "best_model_by_rmse": "Seasonal naive (52w)",
+    "best_rmse_improvement_vs_naive_pct": 22.86
+  },
+  "final_forecast_12w_total_gbp": {
+    "Naive": 3716180.76,
+    "Seasonal naive (52w)": 1767973.57,
+    "ETS (damped Holt)": 3778523.14,
+    "Gradient boosting (lags)": 2112401.56
+  }
+}
